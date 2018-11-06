@@ -7,11 +7,17 @@ If you align the actual character info like this, you can see them more clearly:
 ![](https://i.imgur.com/Iv1yjWq.jpg)
 
 From the image above, the first byte is the character's actual number (this is used in multiple places like the Duel Data. List of each character's number below.
+
 4th byte is the series the character belongs to, 00-Duel Monsters, 01-GX, 02-5D's, 03-Zexal, 04-ARC-V
+
 8th byte, 08 Column from image, is the character's challenge deck number, if its FF FF FF FF, that means they don't have one.
+
 the OC column is the playable flag it seems, regular characters have 01, nonplayable has 00
+
 Column 10-13 is the dlc flag, if its FF FF FF FF that means they are in the game normally. Changing the DLC characters to FF FF FF FF will make them be available normally, but also have to change their bytes in dueldata as well.
+
 Column 18 is the arena that the Duelist Challenge takes place on. 
+
 01 classic
 02 5ds
 03 zexa
@@ -24,6 +30,7 @@ Column 18 is the arena that the Duelist Challenge takes place on.
 Column 20-21 (exact starting point of their base name below), 28-29 (ending of last letter of name and a .), and 30-31 (ending spot of their actual name as it appears in game and then 00 00 00) are pointers to the actual character names below. 
 
 Full list of characters here-
+
 01 Arkana 37
 02 Bandit Keith 39
 03 Bonz
