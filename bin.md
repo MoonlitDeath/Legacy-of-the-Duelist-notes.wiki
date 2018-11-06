@@ -8,4 +8,4 @@ CARD_Prop.bin I think has the actual card attributes in it, but is bitshifted or
 
 pd_limits.bin is the actual banlist the game uses. 
 The actual format is simple, in that the 4 bytes that appear are the number of total banned cards (this must be correct or the actual card descriptions will disappear)
-Say you have 40 cards in your ban list, 28 is the number in hex, so you would add 28 00 here. Each card is 2 bytes each, so after 80 bytes, you would type the number of the Limited cards next in the same way, like 28 00 again if there were 40 limited cards. After 80 more bytes is the Semi-Limited number.
+Say you have 40 cards in your ban list, 28 is the number in hex, so you would add 28 00 here. Each card is 2 bytes each, so after 80 bytes (or however many cards you have added with 2 bytes for each card), you would type the number of the Limited cards next in the same way, like 28 00 again if there were 40 limited cards. After 80 more bytes is the Semi-Limited number.
