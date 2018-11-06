@@ -63,6 +63,43 @@ f7 00,
 85 01,
 ba 01,
 
+
+DuelData.bin is the file for the actual duels. The first 2 bytes are the exact number of the total amount of duels in the game. It's laid out the same as the character file and deck files in that the top half is the actual data, the bottom half is the name of the duel.
+Each duel is 88 Bytes long, so copy from the 8th byte where the data starts and sort them by 88 lines per row.
+For the columns-
+
+04 is the series the duel takes place in,  
+
+08 is the order of each duel in the series, 
+
+OC-Duelist 1, 
+
+10-Duelist 2, 
+
+Columns 14-15 are duelist 1's deck, 
+
+column 18-19 duelist 2's deck. 
+
+1C is the field, 
+
+column 28-29 starting spot for name of duel/starts right before first letter.
+
+
+30-31 ending spot for name of duel/stops after last letter of name and 1 .
+
+
+38-39 position for each duelist, usually will be 1 byte later, but some duelists have alternate forms (like regular Carly and Dark Signer Carly, which you need to add the name in here)
+
+
+40-41 start of duel name second 
+
+
+48-49 stops after 2nd duel name and 00 00 00
+
+
+50-51 flavor text ends before Tip with 00 00 00
+
+
 Full list of characters here-
 
 01 Arkana
