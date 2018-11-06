@@ -19,15 +19,49 @@ Column 10-13 is the dlc flag, if its FF FF FF FF that means they are in the game
 Column 18 is the arena that the Duelist Challenge takes place on. 
 
 01 classic
+
 02 5ds
-03 zexa
+
+03 zexal
+
 04 gx
+
 05 arc
+
 06 blimp
+
 07 grassy
+
 08 barian
 
 Column 20-21 (exact starting point of their base name below), 28-29 (ending of last letter of name and a .), and 30-31 (ending spot of their actual name as it appears in game and then 00 00 00) are pointers to the actual character names below. 
+
+
+The DeckData Bin is laid out similar to the CharBin listed above with 56 bytes for each deck. First byte is the deck number, then if you copy them like the method listed above, its-
+00 number
+
+04 order? always same as 00
+
+08- series deck is from
+
+0c-0d signature card
+
+10- duelist
+
+14-17 dlc flag
+
+18-19 start name of deck
+
+20-21 end name and 1 .
+
+28-29 after description and 3 00 00 00 ends with 2 00 after stop
+
+missing-
+
+f7 00, 
+79 01,
+85 01,
+ba 01,
 
 Full list of characters here-
 
