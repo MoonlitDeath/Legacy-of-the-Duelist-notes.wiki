@@ -1,6 +1,6 @@
 arenadata_E.bin seems to be the actual names of the duel fields, as well as some that aren't even used.
 
-chardata_E.bin is the info for all characters in the game. 
+chardata_E.bin is the info for all characters in the game. This is split into 2 parts, the top half of the file is the actual data, the bottom half is the name of the characters.
 First byte is the total number of characters in the game. 
 After 8 bytes the actual info for each character starts, each character's info is 56 bytes long.
 If you align the actual character info like this, you can see them more clearly:
@@ -65,9 +65,9 @@ ba 01,
 
 Full list of characters here-
 
-01 Arkana 37
+01 Arkana
 
-02 Bandit Keith 39
+02 Bandit Keith
 
 03 Bonz
 
