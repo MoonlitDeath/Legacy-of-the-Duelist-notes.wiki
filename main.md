@@ -32,153 +32,303 @@ Column 20-21 (exact starting point of their base name below), 28-29 (ending of l
 Full list of characters here-
 
 01 Arkana 37
+
 02 Bandit Keith 39
+
 03 Bonz
+
 04 Ishizu
+
 05 Joey Wheeler
+
 06 Mai
+
 07 Mako
+
 08 Pegasus
+
 09 Odion
+
 0A Panik
+
 0B Rex Raptor
+
 0C Seeker
+
 0D Kaiba
+
 0E Solomon
+
 0F Strings
+
 10 Tea
+
 11 Tristan
+
 12 Weevil
+
 13 Yami Bakura
+
 14 Yami Marik
+
 15 Yami Yugi
+
 16 Little Yugi
+
 17 Adrian Gecko
+
 18 Alexis
+
 19 Amnael
+
 1a Aster
+
 1b Atticus
+
 1c Axel
+
 1d Bastion
+
 1e Blair
+
 1f Camula
+
 20 Chazz
+
 21 Chumley
+
 22 Jaden
+
 23 Jesse
+
 24 Jim cook
+
 25 Kagemaru
+
 26 Marcel
+
 27 Nightshroud
+
 28 Sartorius
+
 29 Sheppard
+
 2a Syrus
+
 2b Tania
+
 2c Thelonius
+
 2d Titan
+
 2e Tyranno
+
 2f Vellian Crowler
+
 30 Yubel
+
 31 Zane
+
 32 Akiza
+
 33 Andre
+
 34 Antimony
+
 35 Aporia
+
 36 Bolt
+
 37 Breo
+
 38 Broder
+
 39 Bruno
+
 3a Carly
+
 3b Crow
+
 3c Devack
+
 3d Dragan
+
 3e Greiger
+
 3f Halldor
+
 40 Hunter
+
 41 Jack
+
 42 Jakob
+
 43 Jean
+
 44 Kalin
+
 45 Lazar
+
 46 Leo
+
 47 Lester
+
 48 Luna
+
 49 Misty
+
 4a Mr. Armstrong
+
 4b Primo
+
 4c Rally
+
 4d Rex Goodwin
+
 4e Roman
+
 4f Sayer
+
 50 Sherry
+
 51 Tenzen
+
 52 Trudge
+
 53 Yusei
+
 54 Zone
+
 55 Rio
+
 56 Alito
+
 57 Anna
+
 58 Astral
+
 59 Bronk
+
 5a Cathy
+
 5b Dextra
+
 5c Don1000
+
 5d Dr. Faker
+
 5e Dumon
+
 5f Flip
+
 60 Girag
+
 61 Hart
+
 62 Kite
+
 63 Mizar
+
 64 Mr. Heartland
+
 65 Nash
+
 66 Nelson
+
 67 Nistro
+
 68 Number96
+
 69 Orbital 7
+
 6a Quattro
+
 6b Quinton
+
 6c Ray
+
 6d Reginald Kastle
+
 6e Tori
+
 6f Trey
+
 70 Vector
+
 71 Vetrix
+
 72 Yuma
+
 73 Zexal
+
 74 Zexal III
+
 75 Yuya
+
 76 Yuto
+
 77 Sylvio
+
 78 Sora
+
 79 Dipper
+
 7a Zuzu
+
 7b Julia
+
 7c Gong
+
 7d Kit
+
 7e Infm8
+
 7f Infn8/ Tour Guide (from my mod)
+
 80 Mokuba
+
 81 Shadi
+
 82 Marin
+
 83 Winged Kuriboh
+
 84 Banner
+
 85 Leo as Luna
+
 86 Atticus Unmasked
+
 87 Namu
+
 88 Yami?
+
 8a Regular Bakura
+
 8b Regular Marik
+
 8c Valon
+
 8d Alister
+
 8e Rafael
+
 8f Dartz
+
 90 Declan
+
 91 Celina
+
 92 Aura
+
 93 Tsukikage
+
 94 Yugo
+
 95 Duel Chaser 227
+
 96 shay
+
 97 Dennis
+
 98 Bonaparte
