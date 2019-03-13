@@ -1,0 +1,27 @@
+If you want to edit or make a completely new banlist in the game, you need to edit the pd_limits.bin file. You will find this in the YGO_Data/Bin folder.
+
+First open that file in a hex editor, I use HxD and it looks like this:
+
+!https://i.imgur.com/KY0TEJE.jpg!
+
+
+The first 2 bytes in this file, 48 00, signify the total number of cards that are currently banned. The number may be different in your file depending on if you are using my mod or something else. Anyways, if you use a calculator to convert that number into hex (or use a site like "this":https://www.binaryhexconverter.com/hex-to-decimal-converter) you will see that 48 in hex is 72 in regular numbers, since there are 72 cards that are banned. 
+
+The easiest way to change the banlist is to make a new deck in game and put all the cards you want banned in the deck (make more than 1 deck if you can't fit them all in there). Once you are done, open up your save file in hex again and look for the deck name that you named it in game. In this case I named my deck 'Banned' and I can see it here in the save file:
+
+!https://i.imgur.com/9WzPTHG.jpg!
+
+The numbers I have highlighted are the card ID's that are in the deck. In this case, there's 80 numbers, since each card ID is 2 bytes each and there's 40 cards in the deck. Copy those numbers and back in the pdlimits.bin, remove everything in there so the file is empty, then convert the number of banned cards into hex. In this case its 40 that are in the deck, so that would be 28 00 and the file would look like this:
+
+!https://i.imgur.com/sHyWRgj.jpg!
+
+Please note that because I'm lazy I just copied an AI deck for the example, in yours you shouldn't have any repeat numbers, just use 1 copy of each card in the banned deck. Then do the same exact thing with both Limited and Semi Limited cards, with putting the number in hex ahead of them, then the card ID's and that will create your new ban list. 
+
+Also note if you want to completely remove the banlist entirely from the game, have that pd_limits.bin file look like this: 00 00 00 00 00 00
+
+If for some reason that doesn't work, you can just add a card into each section that doesn't actually exist in the game like a token and write it like this: 01 00 3C 8F 01 00 3D 8F 01 00 3E 0F
+
+This way there is a token card in each section of the banlist (can still use the cards that create these tokens) and you can use all cards in the game normally without having any banlist. 
+
+
+
