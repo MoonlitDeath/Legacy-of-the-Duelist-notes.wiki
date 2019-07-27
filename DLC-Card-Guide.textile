@@ -68,18 +68,18 @@ Gren Maju Da Eiza
 Necroface
 White Dragon Wyverbuster
 
-extra-
+Extra-
 CXyz Simon the Great Moral Leader
 Norito the Moral Leader
 
-side-
+Side-
 Card Ejector
 
 
 Deck name- The Dark Master
 Duel- Bonz's deck, vs Bakura, reverse duel
 
-cards- 
+Cards- 
 Contract with the Dark Master
 End of the World
 Ritual Cage
@@ -95,7 +95,7 @@ Dark Master- Zorc
 Demise, King of Armageddon
 Ruin, Queen of Oblivion
 
-side-
+Side-
 Djinn Demolisher of Rituals
 Djinn Desserere of Rituals
 Djinn Prognosticator of Rituals
@@ -105,7 +105,7 @@ Djinn Releaser of Rituals
 Deck- The Constellar
 Duel- Ishizu's deck, vs Marik
 
-cards- 
+Cards- 
 Constellar Star Chart
 Constellar Star Cradle
 Constellar Twinkle
@@ -136,7 +136,7 @@ Constellar Ptolemy M7
 Deck- The Darkness
 Duel- Marik's deck, vs Ishizu (reverse duel)
 
-cards-
+Cards-
 Darkness Approaches
 Fires of Doomsday
 Overwhelm
@@ -152,7 +152,7 @@ The Wicked Avatar
 The Wicked Dreadroot
 The Wicked Eraser
 
-side-
+Side-
 Clear World
 Creeping Darkness
 Clear Vice Dragon
@@ -160,7 +160,7 @@ Clear Vice Dragon
 Deck- The Mega Monarch
 Duel- Yami Marik's deck, vs Bakura
 
-cards- 
+Cards- 
 Card Advance
 Return of the Monarchs
 Tenacity of the Monarchs
@@ -177,7 +177,7 @@ Thestalos the Firestorm Monarch
 Thestalos the Mega Monarch
 Zaborg the Mega Monarch
 
-side-
+Side-
 Strike of the Monarchs
 Caius the Mega Monarch
 Delg the Dark Monarch
@@ -186,7 +186,7 @@ Delg the Dark Monarch
 Deck- The Malicevorous
 Duel- Yami Bakura's deck, vs Yami Marik (reverse duel)
 
-cards-
+Cards-
 Xyz Energy
 Xyz Override
 Counterforce
@@ -209,17 +209,17 @@ Revived King Ha Des
 Number 43: Manipulator of Souls
 Number 96: Dark Mist
 
-side-
+Side-
 Blue-Blooded Oni
 Doomkaiser Dragon/Assault Mode
 Number C43: High Manipulator of Chaos
 Number C96: Dark Storm
 
 
-deck- Evilswarm
+Deck- Evilswarm
 Duel- Yami Marik's deck, vs Joey Wheeler
 
-cards- 
+Cards- 
 Forbidden Scripture
 Infestation Pandemic
 Infestation Infection
@@ -235,7 +235,7 @@ Evilswarm O'lantern
 Evilswarm Thunderbird
 Evilswarm Zahak
 
-extra-
+Extra-
 Evilswarm Bahamut
 Evilswarm Exciton Knight
 Evilswarm Ophion
@@ -246,7 +246,7 @@ Evilswarm Thanatos
 Deck- Red Eyes
 Duel- Joey Wheeler's deck, vs Yami Marik
 
-cards-
+Cards-
 Cards of the Red Stone
 Dark Dragon Ritual
 Red-Eyes Fusion
@@ -268,16 +268,16 @@ Archfiend Black Skull Dragon
 Red-Eyes Black Dragon Sword
 Red-Eyes Flare Metal Dragon
 
-side-
+Side-
 Red-Eyes Retro Dragon
 Rocket Hermos Cannon
 Time Magic Hammer
 
 
-deck- Kaiju
+Deck- Kaiju
 Duel- Kaiba's deck, vs Yami Bakura
 
-cards-
+Cards-
 Dragoroar
 Interrupted Kaiju Slumber
 Kyoutou Waterfront
@@ -295,9 +295,9 @@ Thunder King, the Lightningstrike Kaiju
 
 
 Deck- Stellarknight
-duel- Sartorius' deck, vs Aster
+Duel- Sartorius' deck, vs Aster
 
-cards-
+Cards-
 Hexatellarknight
 Satellarknight Skybridge
 Stellarnova Alpha
@@ -314,22 +314,22 @@ Satellarknight Sirius
 Satellarknight Unukalhal
 Satellarknight Vega
 
-extra-
+Extra-
 Dark Rebellion Xyz Dragon
 Stellarknight Constellar Diamond
 Stellarknight Delteros
 Stellarknight Triverr
 
-side-
+Side-
 Stellarknight Alpha
 Soul Rope
 Mathematician
 
 
-deck- Gem Knight
+Deck- Gem Knight
 Duel- Aster's deck, vs Sartorious (reverse duel)
 
-cards-
+Cards-
 Gem-Knight Fusion
 Particle Fusion
 Gem-Enhancement 
@@ -343,7 +343,7 @@ Gem-Knight Alexandrite
 Gem-Knight Amber
 Gem-Knight Emerald
 Gem-Knight Obsidian
-Gem-Merchan
+Gem-Merchant
 Gem-Turtle
 
 Extra-
@@ -362,7 +362,7 @@ Gem-Knight Lazuli
 Deck- Fluffal
 Duel- Alexis' deck, vs Amnael
 
-cards-
+Cards-
 Battle Fusion
 Fusion Substitute
 Fusion Weapon
@@ -383,7 +383,7 @@ Extra-
 Frightfur Bear
 Frightfur Wolf
 
-side-
+Side-
 Bashing Shield
 Branch!
 
@@ -391,7 +391,7 @@ Branch!
 Deck- Kozmo
 Duel- Alexis' deck, vs Chazz
 
-cards-
+Cards-
 Kozmotown
 Kozmojo
 Kozmourning
@@ -409,7 +409,7 @@ Kozmo Tincan
 Kozmoll Dark Lady
 Kozmoll Wickedwitch
 
-side-
+Side-
 Kozmo Lightsword
 Kozmo Soartroopers
 
@@ -417,7 +417,7 @@ Kozmo Soartroopers
 Deck- X-Saber
 Duel- Chazz's Deck, vs Alexis
 
-cards-
+Cards-
 Gottoms' Second Call
 Saber Slash
 Sword of Sparkles
@@ -450,7 +450,7 @@ M-X-Saber Invoker
 Deck-Fang of Critias
 Duel- Atticus' deck, vs Amnael 
 
-cards-
+Cards-
 Gateway to Chaos
 Super Soldier Ritual
 The Claw of Hermos
@@ -481,7 +481,7 @@ Mirror Force Dragon
 Deck-TG
 Duel- Bruno's deck, vs Yusei
 
-cards-
+Cards-
 Synchro Boost
 TGX1-HL
 TGX300
@@ -511,7 +511,7 @@ T.G. Blade Blaster
 Deck- Vylon
 Duel- Lazar's deck, vs Crow
 
-cards-
+Cards-
 Vylon Element
 Vylon Filament
 Vylon Material
@@ -544,7 +544,7 @@ Vylon Epsilon
 Deck- Red Dragon Archfiend
 Duel-Rio's deck, vs Tori
 
-cards-
+Cards-
 Dragon's Bind
 Fiend Griefing
 Powerful Rebirth
@@ -574,7 +574,7 @@ Scarlight Red Dragon Archfiend
 Deck- Toon
 Duel- Tori's deck, vs Rio
 
-cards-
+Cards-
 Anti-Magic Arrows
 Comic Hand
 Mimicat
@@ -594,7 +594,7 @@ Toon Cyber Dragon
 Deck-Performapal 
 Duel- Yuma's deck, vs Mr. Heartland
 
-cards-
+Cards-
 Illusion Balloons
 Performapal Revival
 Performapal Friendonkey
@@ -623,7 +623,7 @@ Performapal Whip Snake
 Deck- Prediction Princess
 Duel- Marin's deck, vs Bronk
 
-cards-
+Cards-
 Pre-Preparation of Rites
 Prediction Ritual
 Black Cat-astrophe
@@ -643,7 +643,7 @@ Prediction Princess Tarotrei
 Deck- Performapal
 Duel- Bronk's deck, vs Marin
 
-cards-
+Cards-
 Bubble Barrier
 Pendulum Rising
 Bad Luck Blast
@@ -667,7 +667,7 @@ Performage Trapeze Magician
 Deck- Melodious
 Duel- Yuzu's deck, vs Yuya
 
-cards-
+Cards-
 1st Movement Solo
 Cards from the Sky
 Celestial Transformation
@@ -699,7 +699,7 @@ Hanewata
 Deck- Speedroid
 Duel-Yugo's deck, vs Celina
 
-cards-
+Cards-
 Hi-Speed Re-Level
 Shock Surprise
 Speed Recovery
@@ -724,7 +724,7 @@ Hi-Speedroid Hagoita
 Hi-Speedroid Kendama
 Hi-Speedroid Puzzle
 
-extra- Re-dyce-cle
+Extra- Re-dyce-cle
 
 
 
@@ -732,7 +732,7 @@ extra- Re-dyce-cle
 Deck- Zefra
 Duel- Yuto's deck, vs Yugo
 
-cards-
+Cards-
 Oracle of Zefra
 Zefra Path
 Chosen of Zefra
@@ -753,7 +753,7 @@ Zefraxi, Treasure of the Yang Zing
 Deck- Superheavy Samurai
 Duel- Tristan's deck, vs Shadi
 
-cards-
+Cards-
 Secret Pass to the Treasures
 D2 Shield
 Damage Condenser
@@ -781,7 +781,7 @@ Mecha Bunny
 Deck- Lunalight
 Duel- Yuto's deck, vs Aster
 
-cards-
+Cards-
 Back-Up Rider
 Cattle Call
 Fusion Tag
@@ -806,7 +806,7 @@ Lunalight Panther Dancer
 Deck- Ignknight
 Duel- Aster's deck, vs Yuto
 
-cards-
+Cards-
 Igknight Reload
 Ignition Phoenix
 Igknight Burst
@@ -833,7 +833,7 @@ Twilight Ninja Shingetsu
 Deck- Majespecter
 Duel-Tour Guide's deck, vs Infm8
 
-cards-
+Cards-
 Majespecter Cyclone
 Majespecter Sonics
 Majespecter Storm
@@ -854,7 +854,7 @@ Majespecter Unicorn- Kirin
 Deck- Dinomist
 Duel- Infm8's deck, vs Tour Guide
 
-cards-
+Cards-
 Dinomic Powerload
 Dinomist Charge
 Finite Cards
@@ -874,7 +874,7 @@ Dinomist Stegosaur
 Deck- Masked Hero
 Duel- Winged Kuriboh's deck, vs Banner
 
-cards-
+Cards-
 Form Change
 Hero Heart
 Hero Mask
@@ -906,7 +906,7 @@ Contrast HERO Chaos
 Deck- Aromage
 Duel- Banner's deck, vs Winged Kuriboh
 
-cards-
+Cards-
 Aroma Garden
 Parallel Twister
 Dried Winds
@@ -926,7 +926,7 @@ World Carrotweight Champion
 Deck- DDD
 Duel- Marik's deck, vs Bakura
 
-cards-
+Cards-
 Dark Contract with the Gate
 Dark Contract with the Swamp King
 D/D/D Contract Change
@@ -957,7 +957,7 @@ Contract Laundering
 Deck- Goyo
 Duel- Carly's deck, vs Sayer
 
-cards-
+Cards-
 Graydle Impact
 Synchro Cracker
 Tuner's High
@@ -987,7 +987,7 @@ Goyo Emperor
 Deck- Psyframe
 Duel- Kite's deck, vs Shay
 
-cards-
+Cards-
 PSY-Frame Circuit
 Psychic Blade
 Booby Trap E
@@ -1011,7 +1011,7 @@ PSY-Framelord Zeta
 Deck- Raidraptor
 Duel-Shay's deck, vs Kite
 
-cards- 
+Cards- 
 Raidraptor- Call
 Rank-Up-Magic Doom Double Force
 Rank-Up-Magic Raptor's Force
