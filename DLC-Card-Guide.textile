@@ -1,3 +1,5 @@
+This is a list of the dlc cards that I added to the new duels in the game. The duels in the list that do not have a deck listed are using other decks from the game, the ones that do have a name next to them are the dlc decks, and you can see which cards are in those decks beneath the list (use Ctrl+F to search by name). Also note that if its in a certain character's deck, that means you need to play against them and that deck to be able to win one of those cards.
+
 New Duels Added-
 
 1. Battle For Blue-Eyes-  Kaiba Vs Grandpa
@@ -44,7 +46,7 @@ New Duels Added-
 
 Deck Name- The Chaos
 
-Duel- Yami Bakura vs Bonz
+Duel- Yami Bakura's deck, vs Bonz
 
 
 Cards- 
@@ -75,7 +77,7 @@ Card Ejector
 
 
 Deck name- The Dark Master
-Duel- As Bonz vs Bakura, reverse duel
+Duel- Bonz's deck, vs Bakura, reverse duel
 
 cards- 
 Contract with the Dark Master
@@ -101,7 +103,7 @@ Djinn Releaser of Rituals
 
 
 Deck- The Constellar
-Duel- As Ishizu, vs Marik
+Duel- Ishizu's deck, vs Marik
 
 cards- 
 Constellar Star Chart
@@ -132,7 +134,7 @@ Constellar Ptolemy M7
 
 
 Deck- The Darkness
-Duel- As Marik, vs Ishizu (reverse duel)
+Duel- Marik's deck, vs Ishizu (reverse duel)
 
 cards-
 Darkness Approaches
@@ -156,7 +158,7 @@ Creeping Darkness
 Clear Vice Dragon
 
 Deck- The Mega Monarch
-Duel- As Yami Marik, vs Bakura
+Duel- Yami Marik's deck, vs Bakura
 
 cards- 
 Card Advance
@@ -182,7 +184,7 @@ Delg the Dark Monarch
 
 
 Deck- The Malicevorous
-Duel- Yami Bakura, vs Yami Marik (reverse duel)
+Duel- Yami Bakura's deck, vs Yami Marik (reverse duel)
 
 cards-
 Xyz Energy
@@ -215,7 +217,7 @@ Number C96: Dark Storm
 
 
 deck- Evilswarm
-Duel- Yami Bakura's deck, vs Joey Wheeler
+Duel- Yami Marik's deck, vs Joey Wheeler
 
 cards- 
 Forbidden Scripture
@@ -242,7 +244,7 @@ Evilswarm Thanatos
 
 
 Deck- Red Eyes
-Duel- Joey Wheeler's deck, vs Yami Bakura
+Duel- Joey Wheeler's deck, vs Yami Marik
 
 cards-
 Cards of the Red Stone
@@ -751,36 +753,291 @@ Zefraxi, Treasure of the Yang Zing
 Deck- Superheavy Samurai
 Duel- Tristan's deck, vs Shadi
 
+cards-
+Secret Pass to the Treasures
+D2 Shield
+Damage Condenser
+Superheavy Samurai Big Benkei
+Superheavy Samurai Blue Brawler
+Superheavy Samurai Flutist
+Superheavy Samurai Kabuto
+Superheavy Samurai Scales
+Superheavy Samurai Soulbang Cannon
+Superheavy Samurai Soulbeads
+Superheavy Samurai Soulbreaker Armor
+Superheavy Samurai Soulfire Suit
+Superheavy Samurai Soulpiercer
+Superheavy Samurai Soulshield Wall
+Superheavy Samurai Swordsman
+Superheavy Samurai Trumpeter
+Superheavy Samurai Warlord Susanowo
+
+Extra-
+Machine Duplication
+Mecha Bunny
+
+
+
 Deck- Lunalight
 Duel- Yuto's deck, vs Aster
+
+cards-
+Back-Up Rider
+Cattle Call
+Fusion Tag
+Moon Mirror Shield
+Lunalight Reincarnation Dance
+Secret Blast
+Lunalight Black Sheep
+Lunalight Blue Cat
+Lunalight Purple Butterfly
+Lunalight White Rabbit
+Peropero Cerberus
+Putrid Pudding Body Buddies
+Lunalight Tiger
+Lunalight Wolf
+
+Extra-
+Lunalight Cat Dancer
+Lunalight Leo Dancer
+Lunalight Panther Dancer
+
 
 Deck- Ignknight
 Duel- Aster's deck, vs Yuto
 
+cards-
+Igknight Reload
+Ignition Phoenix
+Igknight Burst
+Painful Escape
+Igknight Champion
+Igknight Lancer
+Igknight Cavalier
+Igknight Crusader
+Igknight Gallant
+Igknight Margrave
+Igknight Paladin
+Igknight Squire
+Igknight Templar
+Igknight Veteran
+
+Side-
+Painful Decision
+Twilight Ninja Getsuga, the Shogun
+Twilight Ninja Nichirin, the Chunin
+Twilight Ninja Shingetsu
+
+
+
 Deck- Majespecter
 Duel-Tour Guide's deck, vs Infm8
+
+cards-
+Majespecter Cyclone
+Majespecter Sonics
+Majespecter Storm
+Majespecter Pegasus
+Majespecter Supercell
+Majespecter Tempest
+Majespecter Tornado
+Pendulum Reborn
+Majespecter Cat-Nekomata
+Majespecter Crow-Yata
+Majespecter Fox- Kyubi
+Majespecter Raccoon-Bunbuku
+Majespecter Toad- Ogama
+Majespecter Unicorn- Kirin
+
+
 
 Deck- Dinomist
 Duel- Infm8's deck, vs Tour Guide
 
+cards-
+Dinomic Powerload
+Dinomist Charge
+Finite Cards
+Pendulum Impenetrable
+Dinomist Eruption
+Dinomist Rush
+Extra Buck
+Dinomist Brachion
+Dinomist Ceratops
+Dinomist Plesios
+Dinomist Pteran
+Dinomist Rex
+Dinomist Spinos
+Dinomist Stegosaur
+
+
 Deck- Masked Hero
 Duel- Winged Kuriboh's deck, vs Banner
+
+cards-
+Form Change
+Hero Heart
+Hero Mask
+Mask Change
+Mask Change II
+Mask Charge
+Rose Bud
+Elemental HERO Flash
+Elemental HERO Edge
+Elemental HERO Knospe
+Elemental HERO Ocean
+Elemental HERO Poison Rose
+Elemental HERO Shadow Mist
+Elemental HERO Voltic
+
+Extra-
+Masked HERO Acid
+Masked HERO Anki
+Masked HERO Dark Law
+Masked HERO Dian
+Masked HERO Divine Wind
+Masked HERO Goka
+Masked HERO Koga
+Masked HERO Vapor
+
+Side-
+Contrast HERO Chaos
 
 Deck- Aromage
 Duel- Banner's deck, vs Winged Kuriboh
 
+cards-
+Aroma Garden
+Parallel Twister
+Dried Winds
+Graceful Tear
+Humid Winds
+Side Effects?
+Aroma Jar
+Aromage Bergamot
+Aromage Cananga
+Aromage Jasmine
+Aromage Rosemary
+Rose Lover
+Rose Paladin
+World Carrotweight Champion
+
+
 Deck- DDD
 Duel- Marik's deck, vs Bakura
+
+cards-
+Dark Contract with the Gate
+Dark Contract with the Swamp King
+D/D/D Contract Change
+D/D/D Human Resources
+Dark Contract with Errors
+Dark Contract with the Witch
+D/D Berfomet
+D/D Necro Slime
+D/D Pandora
+D/D Swirl Slime
+D/D/D Dragon King Pendragon
+D/D Savant Galilei
+D/D Savant Kepler
+D/D/D Oblivion King Abyss Ragnarok
+D/D/D Rebel King Leonidas
+
+Extra-
+D/D/D Oracle King d'Arc
+D/D/D Wave Oblivion King Caesar Ragnarok
+D/D/D Duo-Dawn King Kali Yuga
+D/D/D Marksman King Tell
+D/D/D Wave King Caesar
+
+Side-
+Contract Laundering
+
 
 Deck- Goyo
 Duel- Carly's deck, vs Sayer
 
+cards-
+Graydle Impact
+Synchro Cracker
+Tuner's High
+Graydle Parasite
+Graydle Split
+King's Consonance
+Bird of Paradise Lost
+Escher the Frost Vassal
+Ghost Charon, the Underworld Boatman
+Graydle Alligator
+Graydle Cobra
+Graydle Eagle
+Graydle Slime
+Scapeghost
+
+Extra-
+Goyo Chaser
+Goyo Defender
+Goyo King
+Goyo Predator
+Graydle Dragon
+
+Side-
+Goyo Emperor
+
+
 Deck- Psyframe
 Duel- Kite's deck, vs Shay
+
+cards-
+PSY-Frame Circuit
+Psychic Blade
+Booby Trap E
+First-Aid Squad
+PSY-Frame Overload
+Unwavering Bond
+PSY-Frame Driver
+Ghost Ogre & Snow Rabbit
+Ghost Reaper & Winter Cherries
+PSY-Framegear Alpha
+PSY-Framegear Beta
+PSY-Framegear Delta
+PSY-Framegear Epsilon
+PSY-Framegear Gamma
+
+Extra-
+PSY-Framelord Omega
+PSY-Framelord Zeta
+
 
 Deck- Raidraptor
 Duel-Shay's deck, vs Kite
 
+cards- 
+Raidraptor- Call
+Rank-Up-Magic Doom Double Force
+Rank-Up-Magic Raptor's Force
+Rank-Up-Magic Soul Shave Force
+Raidraptor- Return
+Raptor's Gust
+Raidraptor- Avenge Vulture
+Raidraptor- Booster Strix
+Raidraptor- Fuzzy Lanius
+Raidraptor- Last Strix
+Raidraptor- Mimicry Lanius
+Raidraptor- Pain Lanius
+Raidraptor- Sharp Lanius
+Raidraptor- Tribute Lanius
 
+Extra-
+Raidraptor- Blaze Falcon
+Raidraptor- Force Strix
+Raidraptor- Revolution Falcon
+Raidraptor- Satellite Cannon Falcon
+Raidraptor- Ultimate Falcon
+
+Side-
+Rank-Up-Magic Revolution Force
+Rank-Up-Magic Skip Force
+Raidraptor- Necro Vulture
+Raidraptor- Singing Lanius
 
 
